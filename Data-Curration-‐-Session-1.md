@@ -21,4 +21,6 @@ I followed Protocol4_DataReview
 ## Protocol Updates
 - Specify a uniform editing standard on the protocol.  Having varied text sizing and fonts throughout the dataset not only looks messy, but makes the data more difficult to visually process.
 - Specify how to report if a database has been previously published, but does not have an entry in the JL_DB.  When I collected the data, I added FALSE to the JL_DB_ID column and am now wondering if this would cause issues in using the file for bulk data processing.  The student who collected Dataset 2 did not make any marks in the JL_DB_ID column, but rather simply added this information in the notes/doubts column.
-- Include a note that an article's PMID can be found by searching the article in PubMed.  Some resources housing the articles do not show the PMID. 
+- Include a note that an article's PMID can be found by searching the article in PubMed.  Some resources housing the articles do not show the PMID.
+
+The updated data from this session can be found in https://github.com/cmgibby/BAT102_cmgibson/blob/main/cmgibson_DataCuration12_7_2024.xlsx
