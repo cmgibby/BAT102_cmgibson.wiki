@@ -14,4 +14,4 @@ Another of the articles detailed updates to the Reactome Knowledgebase.  Upon in
 
 Only one database, EndoQuad: https://endoquad.chenzxlab.cn/, was unavailable.  Although I tried to access the site multiple times on different days, the connection would not go through to the site.  Instead, an error for connection timeout would show.
 
-The data from this session can be found in https://github.com/cmgibby/BAT102_cmgibson/blob/main/cmgibson_DataCollection9_9_2024.xlsx.
+*The data from this session can be found in https://github.com/cmgibby/BAT102_cmgibson/blob/main/cmgibson_DataCollection9_9_2024.xlsx.*
