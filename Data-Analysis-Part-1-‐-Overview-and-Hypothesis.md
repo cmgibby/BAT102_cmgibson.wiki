@@ -5,7 +5,7 @@ Investigate how the number of researchers involved in database design and releas
 
 ## Research questions: 
 
-1. How did the number of authors associated to databases evolve over time?
+### 1. How did the number of authors associated to databases evolve over time?
 
 **Hypothesis** : The number of authors associated to databases has increased overtime.
 
@@ -13,7 +13,7 @@ Investigate how the number of researchers involved in database design and releas
 
 **Potential visualizations**: An area plot showing the number of authors to databases over time.
 
-2. How many databases have a large number of authors (more than 10), a medium number of authors (10 to 5), a low number of authors (less than 5)?
+### 2. How many databases have a large number of authors (more than 10), a medium number of authors (10 to 5), a low number of authors (less than 5)?
 
 **Hypothesis** : There is the highest number of databases with a large number of authors, many databases with a medium number of authors, and the least number of databases with a low number of authors.
 
@@ -21,7 +21,7 @@ Investigate how the number of researchers involved in database design and releas
 
 **Potential visualizations**: A column chart displaying the counts of databases in each data group (large, medium, and low number of authors.)  Another potential visualization is a pie chart showing the proportions of each data group.
 
-3. What is the proportion of available/unavailable databases with a high, medium or low number of authors
+### 3. What is the proportion of available/unavailable databases with a high, medium or low number of authors
 
 **Hypothesis** : Databases with a high number of authors will have the highest proportion of available databases, while databases with a medium and low number of authors will have the second highest and lowest proportion of available databases, respectively.
 
