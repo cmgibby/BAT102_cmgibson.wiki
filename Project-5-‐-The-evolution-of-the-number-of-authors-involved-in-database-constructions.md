@@ -1,0 +1,48 @@
+# Introduction
+The evolution of the number of authors involved in database construction provides valuable insight into broader trends in collaborative scientific research.  As modern technology allows the world to become more connected, scientific authors are able to provide access to the databases they created and utilized during the study and publishing of their research.  These databases play a crucial role in biological sciences by storing, organizing, and providing access to vast amounts of biological data. The continued availability of these databases contributes to open data initiatives through the promotion of transparency and reproducibility.  
+
+This research aims to investigate how the number of researchers involved in a database's design and release has evolved over time, and to determine if team size impacts the availability of these databases.  I hope to contribute to knowledge of the optimal structure and collaboration strategies for future database projects through this research and the understanding of these author team size related trends.
+
+# Methods and Dataset
+**Dataset:**
+
+The dataset used in this project consists of 2355 entries (1 entry per database). Offline databases were excluded from this study. This data is a subset of the database information collected by the BAT102 CURE class.  The global dataset is available at https://hurwitzlab.shinyapps.io/DS_Hero
+
+Variables included:
+- db_id : Unique identifier for the database in JL_DB dataset
+- resource_name : Name of the database
+- first_publication : Date of the first article publication of the database
+- nb_authors_max: Number of authors in the article(s) for this database. When several publications were describing the same database, the maximum number of authors was selected.
+- available_2024 : TRUE if the database is available online in 2024, FALSE if not
+
+**Notebook and Data Availability:** 
+
+The data and analysis work for this project are available in the Github  electronic lab notebook linked below.
+
+https://github.com/cmgibby/BAT102_cmgibson
+
+
+# Results
+My first analysis studied the evolution of the number of authors associated with databases over time. My hypothesis posited that the number of authors associated with databases has increased over time. To test this, I plotted the log of the number of authors on each database over time. Using the logarithmic scale on the y-axis helped to compress the scale, making the spread of lower range values more visible and preventing the extremely high outliers from overshadowing the graph. A dot plot visualization illustrates this data, showing a relatively even distribution of data points, a gradual increase in the number of authors, and more significantly higher outliers being recorded as time went on. The addition of a trend line indicated a positive correlation between the number of authors and time. However, despite this positive trend, the shallow slope (m=0.2168) and the low R² value (0.0061) suggest that the trend is not highly significant and possibly driven by the high outliers in the dataset. These outliers, some sporting a number of authors in the hundreds, became more frequent as time progressed. Ultimately, while the data supports the hypothesis of increasing authorship over time, the slight trend and low significance highlight the complexity of the dataset and the influence of extreme values.
+
+This result is possibly due to the accumulating ease of collaboration.  As communication technology continues to progress, a larger number and wider range of authors are able to contribute to a single project. The presence of significant outliers in recent years, with databases having exceptionally high numbers of authors (ranging from 131 to 678), highlights a trend towards larger collaborative efforts.  These outliers may be the effect of the increasing complexity and scale of biological data available, needing exceptionally larger research teams to collect data and create the database.
+
+<img src="https://github.com/cmgibby/BAT102_cmgibson/blob/main/Question1_Plot.png" alt="Example Image" width="600"/>
+
+My second analysis examined the distribution of databases between three data groups, databases with a large number of authors (over ten), databases with a medium number of authors (defined as 5-10), and databases with a low number of authors (less than 5). My hypothesis suggested that there would be the highest number of databases with a large number of authors, many databases with a medium number of authors, and the least number of databases with a low number of authors. To test this hypothesis, I plotted the proportion of database counts per data group out of the total number of database entries. A pie chart was used to visualize this data, as it effectively illustrates each data group's portion of the total. I included data labels for each slice, showing the percentage of the total database count that each group represents. The pie chart results reject my hypothesis, showing that the largest proportion of databases is actually the medium author group (5 to 10 authors), comprising 47% of the dataset. Databases with more than 10 authors made up 28%, while those with less than 5 authors accounted for 25%.  These findings show that medium sized author groups are responsible for almost half of the databases in this data set.  Meanwhile, the other two data groups make up significantly lower proportions of the whole dataset than the medium group but hold similar proportions to each other. 
+ 
+This indicates that medium-sized author teams are the most prevalent in database construction. While the aforementioned authorship teams comprised of hundreds of scientists may be needed for larger, more complex databases, medium sized author groups were able to publish a significantly higher proportion of the total databases.  The medium-sized author groups are likely to be more manageable in terms of funding and administrative support, allowing them to publish more databases.
+
+<img src="https://github.com/cmgibby/BAT102_cmgibson/blob/main/Question2_plot.png" alt="Example Image" width="600"/>
+
+Finally, I analyzed the proportion of available versus unavailable databases within each level of authorship team sizing. My hypothesis posited that databases with a high number of authors would have the highest proportion of available databases, followed by those with a medium number of authors, and finally those with a low number of authors. To investigate this, I plotted the number of available versus unavailable databases within each data group. A 100% stacked column plot was used for this visualization, as it effectively showcases the percentages of available versus unavailable databases for each data group, while allowing for a clear side-by-side comparison. This plot type ensures that the total column height for each data group remains even, making it easier to compare the proportions despite the uneven total counts of data points in each group. The results shown support my hypothesis, indicating that databases with a high number of authors have the highest proportion of availability, followed closely by the medium author group, with the low author group having the lowest proportion of available databases. These findings highlight the potential impact of larger collaborative efforts on the sustainability and ongoing availability of databases. 
+
+This examination of database availability supports the hypothesis that databases with a high number of authors are more likely to remain available.  This may be the result of large author teams having access to more researchers to continuously work on and attend to the database's updates and continued availability.  I expect that databases are less likely to be available when they have less authors, as they have fewer scientists -if any- remaining dedicated to maintaining the database.  Once these scientists have completed their research and published the database, the smaller authorship group is less likely to have members continuously maintaining the database to keep it available.
+
+<img src="https://github.com/cmgibby/BAT102_cmgibson/blob/main/Question3_Plot.png" alt="Example Image" width="600"/>
+
+
+# Conclusions and Future Direction
+In conclusion, the exploration into the evolution of the number of authors involved in database constructions reveals intriguing insights and trends. While it appears that there has been an increase in databases with larger authorship teams -potentially increasing the continued availability of published databases- medium sized authorship groups are responsible for the majority of databases published.
+
+This project's analysis sheds light on important trends in scientific data collaboration and availability, but also lends new questions to prompt further investigation. I would encourage future studies to delve deeper into the factors driving the increase in author numbers and subsequent database availability.  Is it truly technological advancements in collaboration and database management pushing these trends, or will analysis of funding sources and institutional collaboration polices provide a differing insight? This thread of research into database authorship and availability lends itself to the quest for knowledge about scientific collaboration, data availability, and a study's reproducibility.  These aspects of research publications are an important side of science to continue to explore.
