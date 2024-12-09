@@ -39,3 +39,5 @@ Investigate how the number of researchers involved in database design and releas
 - first_publication : Date of the first article publication of the database
 - nb_authors_max: Number of authors in the article(s) for this database. When several publications were describing the same database, the maximum number of authors was selected.
 - available_2024 : TRUE if the database is available online in 2024, FALSE if not
+
+*The dataset used in this project can be found on the first sheet of the spreadsheet found here https://github.com/cmgibby/BAT102_cmgibson/blob/main/cmgibson_Project5_Dataset_Analysis_and_Plots.xlsx*
